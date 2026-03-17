@@ -1,0 +1,5 @@
+node_modules
+storageState.json
+.env
+dataset_*.json
+*.log
